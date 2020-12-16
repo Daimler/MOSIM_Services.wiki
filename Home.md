@@ -27,20 +27,13 @@ service MMIServiceBase
 
 # MMI Services
 
-Scene Access Service: [link to page](Scene Access Service)
+Blender IK Service: [link to page](https://github.com/Daimler/MOSIM_Services/wiki/Blender-IK-Service)
 
-Skeleton Access Service: [link to page](Skeleton Access Service)
+Coordinate System Mapper: [link to page](https://github.com/Daimler/MOSIM_Services/wiki/Coordinate-System-Mappere)
 
-Blender IK Service: [link to page](https://git.hb.dfki.de/mosim/servicescrum/blenderikservice/-/wikis/home)
+Posture Blending Service: [link to page](https://github.com/Daimler/MOSIM_Services/wiki/Posture-Blending-Service)
 
-Coordinate System Mapper: [link to page](https://git.hb.dfki.de/mosim/servicescrum/coordinatesystemmapper/-/wikis/home)
+Path Planning Service: [link to page](https://github.com/Daimler/MOSIM_Services/wiki/Unity-Path-Planning-Service)
 
-Walk Point Estimation Service: [link to page](https://git.hb.dfki.de/mosim/servicescrum/walkpointestimationservice/-/wikis/home)
+Retargeting Service: [link to page](https://github.com/Daimler/MOSIM_Services/wiki/Retargeting-Service)
 
-Posture Blending Service: [link to page](https://git.hb.dfki.de/mosim/servicescrum/postureblendingservice/-/wikis/home)
-
-Path Planning Service: [link to page](https://git.hb.dfki.de/mosim/servicescrum/unitypathplanningservice/-/wikis/home)
-
-Retargeting Service: [link to page](https://git.hb.dfki.de/mosim/servicescrum/retargetingservice/-/wikis/home)
-
-Grasp Point Service: [link to page](https://git.hb.dfki.de/mosim/servicescrum/grasppointservice/-/wikis/home)
