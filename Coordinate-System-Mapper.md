@@ -64,7 +64,7 @@ tBlender = MTransform(...) # Transformation in Blender coordinate system
 tMMI = service.TransformToMMI(tBlender, MDirection.Right, MDirection.Forward, MDirection.up) # Same transformation in MMI coordinate system
 ```
 
-DFKI utilizes an exotic coordinate system with z as the up axis, y as the forward axis and x as the left axis as it considers rotations in a right-handed coordinate system. Thus the service transforms a MQuaternion q as a new MQuaternion(-q.x, q.y, q.z, -q.w) and a MVector3 v as a new MVector3(-v.x, v.y, v.z) by using the service as: 
+DFKI utilizes an exotic coordinate system with y as the up axis, z as the forward axis and x as the left axis as it considers rotations in a right-handed coordinate system. Thus the service transforms a MQuaternion q as a new MQuaternion(-q.x, q.y, q.z, -q.w) and a MVector3 v as a new MVector3(-v.x, v.y, v.z) by using the service as: 
 
 ```python
 tDFKI = MTransform(...) # Transformation in the DFKI coordinate system
